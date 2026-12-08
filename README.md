@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Vivek1566/https-github.com-Vivek1566-Leetcode/tree/master/0001-two-sum) |
+| [2256-minimum-average-difference](https://github.com/Vivek1566/https-github.com-Vivek1566-Leetcode/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -32,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Vivek1566/https-github.com-Vivek1566-Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Vivek1566/https-github.com-Vivek1566-Leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
